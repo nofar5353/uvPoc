@@ -1,0 +1,27 @@
+# Dependencies — installed locally, regenerated from lockfile.
+node_modules/
+
+# Build outputs.
+dist/
+build/
+
+# Vite cache.
+.vite/
+
+# Editor / OS junk.
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Environment files (never commit secrets).
+.env
+.env.*
+!.env.example
+
+# Logs.
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*

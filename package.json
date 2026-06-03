@@ -1,0 +1,10 @@
+{
+  "name": "uvpoc",
+  "version": "0.0.0",
+  "private": true,
+  "description": "C2/HMI drone control POC — monorepo root",
+  "scripts": {
+    "dev:frontend": "pnpm --filter frontend dev"
+  },
+  "packageManager": "pnpm@9.0.0"
+}

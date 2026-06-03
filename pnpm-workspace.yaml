@@ -1,0 +1,5 @@
+# Lists every folder pnpm should treat as a workspace package.
+# Each entry is a folder containing its own package.json.
+packages:
+  - "frontend"
+  - "backend"
